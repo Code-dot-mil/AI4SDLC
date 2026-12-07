@@ -28,6 +28,12 @@ mkdocs build
 
 ```
 
+## Publishing to code.mil
+
+Pushes to `main` publish to this repository’s `gh-pages` branch. To update `code.mil/AI4SDLC/`, initialize the `AI4SDLC` submodule in a checkout of `Code-dot-mil/code.mil`. Fetch and check out the desired commit inside the submodule, then stage and commit the `AI4SDLC` entry from the parent repository. Open a PR against `code.mil`’s `master` branch. The diff should show only the `Subproject commit` SHA changing. [Example submodule update](https://github.com/Code-dot-mil/code.mil/pull/335/files)
+
+Merging the PR triggers the `code.mil` Pages workflow to build and publish the pinned revision. Running that workflow manually on `master` uses the existing pin. [Deployment workflow](https://github.com/Code-dot-mil/code.mil/blob/master/.github/workflows/jekyll.yml)
+
 ## 🚧 Contribution Guidance
 Contributions are welcome from DoD-affiliated collaborators. Please follow these rules:
 
