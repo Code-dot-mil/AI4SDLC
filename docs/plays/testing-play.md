@@ -1,7 +1,7 @@
 ---
 title: "Play: GenAI-Augmented Testing"
 lifecycle: ga
-last_updated: "2025-12-26"
+last_updated: "2026-12-20"
 ---
 
 # Play: AI-Augmented Testing
@@ -20,13 +20,9 @@ This play defines **trusted, auditable practices** for applying GenAI within Dep
 
 📌 **Key takeaway:** Let the *requirements drive the tests*, not the source code.  Maintain human-in-the-loop validation to preserve trust, compliance, and mission assurance.
 
-As described in the [Fundamentals Play](fundamentals-play.md), software health depends on continuous evidence of reliability, security, and resilience. AI-augmented testing improves these indicators and provides measurable input for AI software engineering evaluation criteria (AI-SWEC) based assessments. Early implementations within DoD—including the US Air Force's NIPRGPT system and GAO's pilot chatbot—demonstrate[^Wong24] that when applied with appropriate security controls and human oversight, GenAI-augmented testing can improve test accuracy by up to 57%, increase code coverage by 12%, and enhance bug detection by 24% compared to manual approaches.[^Yu24] These improvements directly address the persistent challenge that inadequate test coverage contributes to 29% of project failures, with 50-70% of defects remaining undetected until production in traditionally-tested systems.[^BS2024]
+As described in the [Fundamentals Play](fundamentals-play.md), software health depends on continuous evidence of reliability, security, and resilience. AI-augmented testing improves these indicators and provides measurable input for AI software engineering evaluation criteria (AI-SWEC) based assessments. The quality of what the model is given matters: in one study, LLMs prompted with correct code rather than incorrect code produced tests with 57% better accuracy, 12% better code coverage, and 24% better bug detection.[^Huang24] The same study found that adding natural language descriptions of the code also improved results. Tests generated from defective code can therefore miss the defects they are meant to catch, which is why this play derives tests from requirements and keeps a human in the loop.
 
-[^Wong24]: W. Wong, "Federal Agencies Experiment with Generative AI While Incorporating Safeguards," FedTech Magazine, Aug. 6, 2024. [Online]. Available: https://fedtechmagazine.com/article/2024/08/federal-agencies-experiment-generative-ai-while-incorporating-safeguards
-
-[^Yu24]: J. Yu et al., "Measuring the Influence of Incorrect Code on Test Generation," arXiv preprint arXiv:2409.09464, 2024. [Online]. Available: https://arxiv.org/abs/2409.09464
-
-[^BS2024]:BrowserStack, "How to Improve Automation Test Coverage," BrowserStack Guide, Oct. 22, 2024. [Online]. Available: https://www.browserstack.com/guide/improve-automation-test-coverage
+[^Huang24]: D. Huang, J. M. Zhang, M. Harman, M. Du, and H. Cui, "Measuring the Influence of Incorrect Code on Test Generation," arXiv preprint arXiv:2409.09464, 2024. [Online]. Available: https://arxiv.org/abs/2409.09464
 <!--
 TODO (Exec Summary):
 -- add link to AI-SWEC-play.md when completed
